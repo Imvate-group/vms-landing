@@ -1,14 +1,12 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 @layer components {
   .feature-card {
-    @apply p-6 rounded-lg bg-gradient-to-br from-primary-900/10 to-transparent border border-primary-500/20 hover:border-primary-500/50 transition-all duration-300 transform hover:-translate-y-1;
+    @apply p-6 rounded-lg border border-indigo-500/20 hover:border-indigo-500/50 transition-all duration-300 transform hover:-translate-y-1;
   }
 
   .metric-card {
-    @apply p-8 rounded-lg bg-gradient-to-br from-primary-900/20 to-transparent border border-primary-500/20 text-center hover:border-primary-500/50 transition-all;
+    @apply p-8 rounded-lg border border-indigo-500/20 text-center hover:border-indigo-500/50 transition-all;
   }
 }
 

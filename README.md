@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Xirmon - Enterprise WMS Landing Page
 
 A modern, beautifully animated landing page for Xirmon, an enterprise-grade Warehouse Management System (WMS). Built with cutting-edge technologies and inspired by premium design practices from companies like Apple.

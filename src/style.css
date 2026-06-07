@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .feature-card {
+    @apply p-6 rounded-lg bg-gradient-to-br from-primary-900/10 to-transparent border border-primary-500/20 hover:border-primary-500/50 transition-all duration-300 transform hover:-translate-y-1;
+  }
+
+  .metric-card {
+    @apply p-8 rounded-lg bg-gradient-to-br from-primary-900/20 to-transparent border border-primary-500/20 text-center hover:border-primary-500/50 transition-all;
+  }
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a 0%, #1a1f3a 100%);
+}
+
+@keyframes blob {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.hero-title {
+  animation: slideInUp 0.8s ease-out forwards;
+}
+
+.hero-subtitle {
+  animation: slideInUp 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+.hero-cta {
+  animation: slideInUp 0.8s ease-out 0.4s forwards;
+  opacity: 0;
+}
+
+.demo-grid {
+  animation: slideInUp 0.8s ease-out 0.6s forwards;
+  opacity: 0;
+}
+
+.features-grid > div {
+  animation: slideInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.features-grid > div:nth-child(1) { animation-delay: 0.1s; }
+.features-grid > div:nth-child(2) { animation-delay: 0.2s; }
+.features-grid > div:nth-child(3) { animation-delay: 0.3s; }
+.features-grid > div:nth-child(4) { animation-delay: 0.4s; }
+.features-grid > div:nth-child(5) { animation-delay: 0.5s; }
+.features-grid > div:nth-child(6) { animation-delay: 0.6s; }
+
+.metric-number {
+  animation: fadeIn 1s ease-out forwards;
+  opacity: 0;
+}
+
+.glow {
+  box-shadow: 0 0 30px rgba(99, 102, 241, 0.3);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #a4b5ff 0%, #6366f1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+button {
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+button:hover {
+  box-shadow: 0 8px 32px rgba(99, 102, 241, 0.3);
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.25rem;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4338ca;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4f46e5;
+}
